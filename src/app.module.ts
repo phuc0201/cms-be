@@ -33,19 +33,10 @@ import { SiteConfigModule } from './site-config/site-config.module';
       inject: [ConfigService],
       useFactory: (configService: ConfigService) => {
         return {
-          type: 'mysql',
-          url: configService.get<string>(AppConfig.mysql.url),
-
-          // 🔑 QUAN TRỌNG
-          charset: 'utf8mb4',
-
-          // optional nhưng nên có
-          collation: 'utf8mb4_unicode_ci', // entities: [__dirname + '/**/entities/*.{ts,js}'],
+          type: 'postgres',
+          url: configService.get<string>(AppConfig.database.url),
           autoLoadEntities: true,
           synchronize: true,
-          // subscribers: [
-          //   __dirname + '/database/subscribers/**/*.subscriber{.ts,.js}',
-          // ],
         };
       },
     }),

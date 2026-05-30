@@ -4,8 +4,8 @@ export const AppConfig = {
   jwtExpiresIn: 'JWT_EXPIRES_IN',
   cmsOrigin: 'CMS_ORIGIN',
   landingOrigin: 'LANDING_ORIGIN',
-  mysql: {
-    url: 'MYSQL_URL',
+  database: {
+    url: 'DB_URL',
   },
   admin: {
     email: 'ADMIN_EMAIL',
