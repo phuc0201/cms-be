@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="vi" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="color-scheme" content="light" />
+    <meta name="supported-color-schemes" content="light" />
+    <title>Tin nhắn liên hệ mới</title>
+    <style>
+      :root {
+        color-scheme: light only;
+      }
+
+      body,
+      table,
+      td,
+      div,
+      p,
+      a {
+        -webkit-text-size-adjust: 100% !important;
+        -ms-text-size-adjust: 100% !important;
+      }
+      body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background-color: #eceeff !important;
+        font-family:
+          -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana, Arial, sans-serif;
+      }
+      table {
+        border-collapse: collapse;
+        mso-table-lspace: 0pt;
+        mso-table-rspace: 0pt;
+      }
+      img {
+        border: 0;
+        outline: none;
+        text-decoration: none;
+      }
+
+      /* Override dark mode */
+      @media (prefers-color-scheme: dark) {
+        .bg-outer {
+          background-color: #eceeff !important;
+        }
+        .bg-white {
+          background-color: #ffffff !important;
+        }
+        .bg-card {
+          background-color: #ede9ff !important;
+        }
+        .bg-foot {
+          background-color: #e8e4ff !important;
+        }
+        .c-dark {
+          color: #1e1b4b !important;
+        }
+        .c-label {
+          color: #7c70c4 !important;
+        }
+        .c-foot {
+          color: #6b62ac !important;
+        }
+        .c-sub {
+          color: #d6cfff !important;
+        }
+        .c-link {
+          color: #4a38d6 !important;
+        }
+        .c-ts {
+          color: #4a38d6 !important;
+        }
+        .bg-ts {
+          background-color: #ddd8ff !important;
+        }
+        .bg-div {
+          background-color: #ddd8ff !important;
+        }
+      }
+      [data-ogsc] .bg-white {
+        background-color: #ffffff !important;
+      }
+      [data-ogsc] .bg-card {
+        background-color: #ede9ff !important;
+      }
+      [data-ogsc] .c-dark {
+        color: #1e1b4b !important;
+      }
+
+      /* Responsive */
+      @media only screen and (max-width: 600px) {
+        .outer-td {
+          padding: 20px 10px 36px !important;
+        }
+        .header-td {
+          padding: 32px 20px 28px !important;
+        }
+        .h-title {
+          font-size: 19px !important;
+          line-height: 1.4 !important;
+        }
+        .h-sub {
+          font-size: 13px !important;
+        }
+        .body-td {
+          padding: 22px 16px 20px !important;
+        }
+        .info-td {
+          padding: 12px 14px !important;
+        }
+        .msg-td {
+          padding: 14px 14px !important;
+        }
+        .footer-td {
+          padding: 18px 16px !important;
+        }
+        .val {
+          font-size: 14px !important;
+        }
+        .msg-text {
+          font-size: 14px !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body
+    bgcolor="#ECEEFF"
+    style="margin: 0; padding: 0; background-color: #eceeff"
+  >
+    <table
+      role="presentation"
+      width="100%"
+      cellspacing="0"
+      cellpadding="0"
+      border="0"
+      bgcolor="#ECEEFF"
+      class="bg-outer"
+      style="background-color: #eceeff"
+    >
+      <tr>
+        <td
+          align="center"
+          class="outer-td bg-outer"
+          style="padding: 32px 12px 44px; background-color: #eceeff"
+        >
+          <!-- CARD -->
+          <table
+            role="presentation"
+            width="560"
+            cellspacing="0"
+            cellpadding="0"
+            border="0"
+            class="bg-white"
+            style="
+              width: 560px;
+              max-width: 100%;
+              background-color: #ffffff;
+              border-radius: 18px;
+              overflow: hidden;
+            "
+          >
+            <!-- ─── HEADER ─── -->
+            <tr>
+              <td
+                class="header-td"
+                align="center"
+                bgcolor="#5040E0"
+                style="
+                  padding: 40px 28px 34px;
+                  background-color: #5040e0;
+                  background-image: linear-gradient(
+                    150deg,
+                    #3d2fcc 0%,
+                    #6b52f0 55%,
+                    #40c0f5 100%
+                  );
+                "
+              >
+                <!-- SVG icon circle -->
+                <!-- SVG icon circle -->
+                <img
+                  src="https://medibiotech.vn/public/email-icon.png"
+                  alt=""
+                  width="130"
+                  height="130"
+                  style="
+                    display: block;
+                    margin: 0 auto 20px;
+                    position: relative;
+                    z-index: 1;
+                    border: 0;
+                    outline: 0;
+                  "
+                />
+
+                <!-- Badge -->
+                <table
+                  role="presentation"
+                  cellspacing="0"
+                  cellpadding="0"
+                  border="0"
+                  align="center"
+                  style="margin: 0 auto 14px"
+                >
+                  <tr>
+                    <td
+                      bgcolor="#7060F0"
+                      style="
+                        padding: 4px 16px;
+                        border-radius: 99px;
+                        background-color: #7060f0;
+                        font-size: 11px;
+                        font-weight: 700;
+                        color: #ffffff;
+                        letter-spacing: 0.1em;
+                        text-transform: uppercase;
+                        font-family:
+                          -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana,
+                          Arial, sans-serif;
+                      "
+                    >
+                      &#9993;&nbsp; LIÊN HỆ MỚI
+                    </td>
+                  </tr>
+                </table>
+
+                <p
+                  class="h-title"
+                  style="
+                    margin: 0 0 10px;
+                    font-size: 22px;
+                    font-weight: 700;
+                    color: #ffffff;
+                    line-height: 1.35;
+                    font-family:
+                      -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana, Arial,
+                      sans-serif;
+                  "
+                >
+                  Bạn có một tin nhắn mới<br />từ khách hàng! &#127881;
+                </p>
+                <p
+                  class="h-sub c-sub"
+                  style="
+                    margin: 0;
+                    font-size: 14px;
+                    font-weight: 400;
+                    color: #d6cfff;
+                    line-height: 1.65;
+                    font-family:
+                      -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana, Arial,
+                      sans-serif;
+                  "
+                >
+                  Khách hàng vừa gửi liên hệ qua website.<br />
+                  Hãy phản hồi sớm nhất có thể nhé.
+                </p>
+              </td>
+            </tr>
+
+            <!-- ─── BODY ─── -->
+            <tr>
+              <td
+                class="body-td bg-white"
+                bgcolor="#ffffff"
+                style="padding: 26px 28px 22px; background-color: #ffffff"
+              >
+                <p
+                  class="c-label"
+                  style="
+                    margin: 0 0 14px;
+                    font-size: 11px;
+                    font-weight: 700;
+                    letter-spacing: 0.13em;
+                    text-transform: uppercase;
+                    color: #7c70c4;
+                    font-family:
+                      -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana, Arial,
+                      sans-serif;
+                  "
+                >
+                  Thông tin khách hàng
+                </p>
+
+                <!-- Email row -->
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellspacing="0"
+                  cellpadding="0"
+                  border="0"
+                  style="
+                    margin-bottom: 10px;
+                    border-collapse: separate;
+                    border-spacing: 0;
+                    border-radius: 10px;
+                    overflow: hidden;
+                  "
+                >
+                  <tr>
+                    <td
+                      width="100%"
+                      bgcolor="#EDE9FF"
+                      class="bg-card info-td"
+                      style="
+                        width: 100%;
+                        background-color: #ede9ff;
+                        border-radius: 10px;
+                        padding: 13px 16px;
+                      "
+                    >
+                      <p
+                        class="c-label"
+                        style="
+                          margin: 0 0 3px;
+                          font-size: 10px;
+                          font-weight: 700;
+                          color: #7c70c4;
+                          text-transform: uppercase;
+                          letter-spacing: 0.1em;
+                          font-family:
+                            -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana,
+                            Arial, sans-serif;
+                        "
+                      >
+                        Email
+                      </p>
+                      <p
+                        class="val c-dark"
+                        style="
+                          margin: 0;
+                          font-size: 15px;
+                          font-weight: 700;
+                          color: #1e1b4b;
+                          word-break: break-all;
+                          font-family:
+                            -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana,
+                            Arial, sans-serif;
+                        "
+                      >
+                        <a
+                          href="mailto:{{email}}"
+                          class="c-link"
+                          style="color: #4a38d6; text-decoration: none"
+                          >{{email}}</a
+                        >
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Phone row -->
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellspacing="0"
+                  cellpadding="0"
+                  border="0"
+                  style="
+                    margin-bottom: 10px;
+                    border-collapse: separate;
+                    border-spacing: 0;
+                    border-radius: 10px;
+                    overflow: hidden;
+                  "
+                >
+                  <tr>
+                    <td
+                      width="100%"
+                      bgcolor="#EDE9FF"
+                      class="bg-card info-td"
+                      style="
+                        width: 100%;
+                        background-color: #ede9ff;
+                        border-radius: 10px;
+                        padding: 13px 16px;
+                      "
+                    >
+                      <p
+                        class="c-label"
+                        style="
+                          margin: 0 0 3px;
+                          font-size: 10px;
+                          font-weight: 700;
+                          color: #7c70c4;
+                          text-transform: uppercase;
+                          letter-spacing: 0.1em;
+                          font-family:
+                            -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana,
+                            Arial, sans-serif;
+                        "
+                      >
+                        Số điện thoại
+                      </p>
+                      <p
+                        class="val c-dark"
+                        style="
+                          margin: 0;
+                          font-size: 15px;
+                          font-weight: 700;
+                          color: #1e1b4b;
+                          font-family:
+                            -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana,
+                            Arial, sans-serif;
+                        "
+                      >
+                        <a
+                          href="tel:{{phone}}"
+                          class="c-link"
+                          style="color: #4a38d6; text-decoration: none"
+                          >{{phone}}</a
+                        >
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Name row -->
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellspacing="0"
+                  cellpadding="0"
+                  border="0"
+                  style="
+                    margin-bottom: 10px;
+                    border-collapse: separate;
+                    border-spacing: 0;
+                    border-radius: 10px;
+                    overflow: hidden;
+                  "
+                >
+                  <tr>
+                    <td
+                      width="100%"
+                      bgcolor="#EDE9FF"
+                      class="bg-card info-td"
+                      style="
+                        width: 100%;
+                        background-color: #ede9ff;
+                        border-radius: 10px;
+                        padding: 13px 16px;
+                      "
+                    >
+                      <p
+                        class="c-label"
+                        style="
+                          margin: 0 0 3px;
+                          font-size: 10px;
+                          font-weight: 700;
+                          color: #7c70c4;
+                          text-transform: uppercase;
+                          letter-spacing: 0.1em;
+                          font-family:
+                            -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana,
+                            Arial, sans-serif;
+                        "
+                      >
+                        Tên người gửi
+                      </p>
+                      <p
+                        class="val c-dark"
+                        style="
+                          margin: 0;
+                          font-size: 15px;
+                          font-weight: 700;
+                          color: #1e1b4b;
+                          font-family:
+                            -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana,
+                            Arial, sans-serif;
+                        "
+                      >
+                        {{name}}
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Divider -->
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellspacing="0"
+                  cellpadding="0"
+                  border="0"
+                  style="margin: 16px 0 20px"
+                >
+                  <tr>
+                    <td
+                      bgcolor="#DDD8FF"
+                      class="bg-div"
+                      style="
+                        height: 1px;
+                        font-size: 1px;
+                        line-height: 1px;
+                        background-color: #ddd8ff;
+                      "
+                    >
+                      &nbsp;
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Message box -->
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellspacing="0"
+                  cellpadding="0"
+                  border="0"
+                  style="
+                    border-collapse: separate;
+                    border-spacing: 0;
+                    border-radius: 10px;
+                    overflow: hidden;
+                    border-left: 4px solid #4a38d6;
+                  "
+                >
+                  <tr>
+                    <td
+                      width="100%"
+                      bgcolor="#EDE9FF"
+                      class="bg-card msg-td"
+                      style="
+                        width: 100%;
+                        background-color: #ede9ff;
+                        border-radius: 10px;
+                        padding: 15px 16px;
+                      "
+                    >
+                      <p
+                        class="c-label"
+                        style="
+                          margin: 0 0 8px;
+                          font-size: 10px;
+                          font-weight: 700;
+                          color: #7c70c4;
+                          letter-spacing: 0.13em;
+                          text-transform: uppercase;
+                          font-family:
+                            -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana,
+                            Arial, sans-serif;
+                        "
+                      >
+                        Nội dung tin nhắn
+                      </p>
+                      <p
+                        class="msg-text c-dark"
+                        style="
+                          margin: 0;
+                          font-size: 15px;
+                          font-weight: 400;
+                          color: #1e1b4b;
+                          line-height: 1.75;
+                          white-space: pre-wrap;
+                          font-family:
+                            -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana,
+                            Arial, sans-serif;
+                        "
+                      >
+                        {{message}}
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Timestamp -->
+                <table
+                  role="presentation"
+                  cellspacing="0"
+                  cellpadding="0"
+                  border="0"
+                  style="margin-top: 14px"
+                >
+                  <tr>
+                    <td
+                      class="c-ts bg-ts"
+                      bgcolor="#DDD8FF"
+                      style="
+                        padding: 5px 14px;
+                        border-radius: 99px;
+                        background-color: #ddd8ff;
+                        font-size: 12px;
+                        font-weight: 600;
+                        color: #4a38d6;
+                        font-family:
+                          -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana,
+                          Arial, sans-serif;
+                      "
+                    >
+                      &#128336;&nbsp; {{received_at}}
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- ─── FOOTER ─── -->
+            <tr>
+              <td
+                class="footer-td bg-foot"
+                align="center"
+                bgcolor="#E8E4FF"
+                style="
+                  padding: 18px 28px;
+                  background-color: #e8e4ff;
+                  border-top: 1px solid #d5cfff;
+                "
+              >
+                <p
+                  class="c-foot"
+                  style="
+                    margin: 0;
+                    font-size: 12px;
+                    font-weight: 400;
+                    color: #6b62ac;
+                    line-height: 1.7;
+                    font-family:
+                      -apple-system, 'Segoe UI', Tahoma, Geneva, Verdana, Arial,
+                      sans-serif;
+                  "
+                >
+                  Email này được gửi tự động khi có khách hàng điền form trên
+                  website.<br />
+                  Vui lòng không trả lời email này.
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

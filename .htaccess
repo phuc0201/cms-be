@@ -1,0 +1,7 @@
+RewriteEngine On
+# Chuyển hướng (Proxy) truy cập đến cổng 3000 của Node.js
+RewriteRule ^(.*)$ http://127.0.0.1:3000/$1 [P,L]
+
+# Bắt buộc sử dụng HTTPS (Tùy chọn)
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]

@@ -1,0 +1,46 @@
+<svg viewBox="0 0 130 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Glow circle -->
+  <circle cx="65" cy="65" r="55" fill="rgba(255,255,255,0.12)" />
+
+  <!-- Envelope body -->
+  <rect x="22" y="42" width="86" height="58" rx="10" fill="white" fill-opacity="0.95" />
+
+  <!-- Envelope flap -->
+  <path
+    d="M22 52 L65 76 L108 52 L108 42 Q108 42 65 68 Q22 42 22 42 Z"
+    fill="rgba(107,92,231,0.15)"
+  />
+  <path
+    d="M22 52 L65 76 L108 52"
+    stroke="rgba(107,92,231,0.4)"
+    stroke-width="1.5"
+    fill="none"
+  />
+
+  <!-- Lines inside envelope -->
+  <rect x="36" y="68" width="30" height="4" rx="2" fill="#D0CAFF" />
+  <rect x="36" y="78" width="20" height="4" rx="2" fill="#E8E5FF" />
+
+  <!-- Sparkle top-right -->
+  <g transform="translate(95, 28)">
+    <path
+      d="M0 -10 L2.5 -2.5 L10 0 L2.5 2.5 L0 10 L-2.5 2.5 L-10 0 L-2.5 -2.5 Z"
+      fill="#FFD54F"
+      opacity="0.9"
+    />
+  </g>
+
+  <!-- Sparkle left -->
+  <g transform="translate(28, 30)">
+    <path
+      d="M0 -7 L1.8 -1.8 L7 0 L1.8 1.8 L0 7 L-1.8 1.8 L-7 0 L-1.8 -1.8 Z"
+      fill="#80DEEA"
+      opacity="0.85"
+    />
+  </g>
+
+  <!-- Dot accents -->
+  <circle cx="100" cy="48" r="3.5" fill="#F48FB1" opacity="0.8" />
+  <circle cx="18" cy="70" r="2.5" fill="#FFD54F" opacity="0.7" />
+  <circle cx="112" cy="82" r="2" fill="#80DEEA" opacity="0.6" />
+</svg>
